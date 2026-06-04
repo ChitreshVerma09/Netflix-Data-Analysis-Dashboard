@@ -29,3 +29,5 @@ Launch the Streamlit server directly from your terminal. This will automatically
 
 Bash
 streamlit run app.py
+
+Author Chitresh B.Tech Project
