@@ -30,4 +30,8 @@ Launch the Streamlit server directly from your terminal. This will automatically
 Bash
 streamlit run app.py
 
-Author Chitresh B.Tech Project
+🎬 Netflix Global Data Analytics Dashboard
+▶️ [Live Demo App Link](https://netflix-data-analysis-dashboard-gjxonixn37yhcgd9zxkmj3.streamlit.app/)
+An interactive, full-stack Data Analytics web application built using **Python** and **Streamlit**...
+
+Author Chitresh Verma
